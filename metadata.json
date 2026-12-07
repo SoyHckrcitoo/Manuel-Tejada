@@ -1,0 +1,8 @@
+{
+  "name": "Manuel Tejada",
+  "description": "An immersive, experimental digital universe featuring real-time updates and archival content for artist Manuel Tejada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
